@@ -1,8 +1,7 @@
 # Kristoffer Eide
 
-Applied Physics and Mathematics student at NTNU, specialising in industrial
-mathematics. Working part-time as a developer at DNB Asset Management,
-building data reconciliation and structuring tools in Python and SQL.
+3rd year Applied Physics and Mathematics student at NTNU, specializing in industrial
+mathematics. Currently working as a course coordinator in linear statistical models and on a research project on PDE inverse-modeling of EKG data. 
 
 ## Selected projects
 - [ekg-data-driven-pdes](https://github.com/samuelvasshus/ekg-data-driven-pdes) — identifying differential equations from ECG signals by least squares in Fourier space; ongoing, under supervision at NTNU
